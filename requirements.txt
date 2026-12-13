@@ -1,0 +1,10 @@
+# Tested Python 3.12 CPU dependencies (Linux x86_64)
+# System prerequisite for FLAC decoding on Debian/Ubuntu: apt-get install -y libsndfile1
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.10.0
+netCDF4==1.7.5.1.post1
+soundfile==0.14.0
+matplotlib>=3.9,<4.0

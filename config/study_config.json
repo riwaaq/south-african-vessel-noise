@@ -1,0 +1,25 @@
+{
+  "local_window_minutes": 3,
+  "random_seed": 101,
+  "bootstrap_block_days": 2,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261213,
+  "min_full_day_minutes": 1296,
+  "partial_day_minutes": 648,
+  "ais_dates": {
+    "SB03_16": [
+      "2021-06-02",
+      "2021-06-16",
+      "2021-06-30",
+      "2021-07-07",
+      "2021-07-21"
+    ],
+    "GR01_06": [
+      "2021-05-05",
+      "2021-05-26",
+      "2021-06-16",
+      "2021-07-07",
+      "2021-07-28"
+    ]
+  }
+}

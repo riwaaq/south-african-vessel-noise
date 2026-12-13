@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+work_repro/
+repro_out/
+South_African_Real_Acoustics.zip
+Test.csv
+*.parquet
+*.flac
+*.nc
+.env
